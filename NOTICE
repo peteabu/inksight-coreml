@@ -1,0 +1,22 @@
+InkSight for Core ML
+Copyright 2026 Peter Abu
+
+This product is an unofficial port of InkSight-Small-p, a model by Google
+Research, to Core ML for iOS and macOS. It is not made, endorsed or supported
+by Google.
+
+The original model and code are licensed under the Apache License, Version 2.0:
+  Model:  https://huggingface.co/Derendering/InkSight-Small-p
+  Code:   https://github.com/google-research/inksight
+
+The model architecture rebuilt in scripts/inksight_torch.py, and the weights
+that the scripts in scripts/ convert, come from that release. The converted
+weights are modified: rebuilt in PyTorch, scaled for 16-bit precision,
+converted to Core ML, trimmed to a Latin-script output vocabulary, and
+quantised to 8 bits.
+
+InkSight is described in:
+  Blagoj Mitrevski, Arina Rak, Julian Schnitzler, Chengkun Li, Andrii Maksai,
+  Jesse Berent, Claudiu Cristian Musat. "InkSight: Offline-to-Online
+  Handwriting Conversion by Teaching Vision-Language Models to Read and
+  Write." Transactions on Machine Learning Research, 2025. arXiv:2402.05804.

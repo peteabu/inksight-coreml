@@ -1,0 +1,7 @@
+# PyTorch rebuild and Core ML conversion.
+torch==2.7.0
+coremltools==9.0
+numpy<2.3        # numpy 2.4 breaks coremltools 9
+sentencepiece
+pillow
+scipy

@@ -1,0 +1,6 @@
+# Only to read the original SavedModel (tf_ref.py, export_weights.py, tf_probe.py).
+# Python 3.11. The model card asks for TensorFlow 2.15-2.17.
+tensorflow>=2.15,<2.18
+tensorflow-text>=2.15,<2.18
+numpy
+pillow
